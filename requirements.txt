@@ -1,0 +1,8 @@
+streamlit==1.37.0
+yfinance
+pandas
+openpyxl
+xlsxwriter
+matplotlib
+google-generativeai
+python-dotenv
